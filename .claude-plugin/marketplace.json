@@ -1,0 +1,12 @@
+{
+  "name": "unilog-sdlc-skills",
+  "description": "Unilog AI-native SDLC skills",
+  "owner": { "name": "Unilog AI" },
+  "plugins": [
+    {
+      "name": "sdlc-skills",
+      "source": ".",
+      "description": "Skills for Unilog's AI-native SDLC: bootstrap-docs, grill, create-spec, glab-setup, challenge-mr"
+    }
+  ]
+}
